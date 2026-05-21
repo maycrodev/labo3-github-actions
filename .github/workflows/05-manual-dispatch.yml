@@ -1,0 +1,21 @@
+name: 05 - Manual Dispatch
+
+on:
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: Target environment to deploy
+        type: choice
+        required: true
+        default: dev
+        options:
+          - dev
+          - staging
+          - prod
+
+jobs:
+  print-input:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print selected environment
+        run: echo "Selected environment is ${{ inputs.environment }}"

@@ -1,0 +1,13 @@
+{
+  "name": "labo3-github-actions",
+  "version": "1.0.0",
+  "description": "App minima Node.js para el Labo 3 de Github Actions",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test",
+    "lint": "node --check index.js && node --check test/index.test.js",
+    "start": "node index.js",
+    "build": "node -e \"console.log('build complete')\""
+  },
+  "license": "MIT"
+}
